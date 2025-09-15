@@ -72,8 +72,8 @@ public class Main {
                         float av;
                         float sum = 0;
 
-                        for (int i = 0; i < dices.length; i++) {
-                            sum += dices[i];
+                        for (int dice : dices) {
+                            sum += dice;
                         }
 
                         av = sum / (dices.length + 1);
@@ -106,7 +106,6 @@ public class Main {
                 }
             } catch (Exception e) {
                 System.out.println("No No No Buddy, You need proper values here! 😈");
-                e.printStackTrace();
             }
         }
     }
